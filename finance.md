@@ -69,6 +69,11 @@
 | ┖ ┖ accentSum  | 金额 | Double |
 | ┖ ┖ month  | 日期 | String |
 | ┖ ┖ className  | 类别名称 | String |
+| ┖ capitaConsumption  | 人均消费 | List |
+| ┖ ┖ countSum  | 金额(人数) | Integer |
+| ┖ ┖ accentSum  | 金额 | Double |
+| ┖ ┖ month  | 日期 | String |
+| ┖ ┖ className  | 类别名称 | String |
 | changeAccoent  | 充值趋势 | list |
 | ┖ countSum  | 金额(人数) | Integer |
 | ┖ accentSum  | 金额 | Double |
