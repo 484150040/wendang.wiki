@@ -21,7 +21,7 @@
 |  :----  | :----  | :---- |
 | countSum  | 短期用药 | Integer |
 | longSum  | 长期用药 | Integer |
-| numSum  | 每月就医 | Integer |
+| numSum  | 当日就医 | Integer |
 | oldCountSum  | 当前短期用药 | Integer |
 | oldLongSum  | 当前长期用药 | Integer |
 | oldNumSum  | 当前就医情况 | Integer |
