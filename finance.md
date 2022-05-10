@@ -79,11 +79,6 @@
 | ┖ accentSum  | 金额 | Double |
 | ┖ month  | 日期 | String |
 | ┖ className  | 类别名称 | String |
-| changeType  | 充值方式趋势 | list |
-| ┖ countSum  | 金额(人数) | Integer |
-| ┖ accentSum  | 金额 | Double |
-| ┖ month  | 日期 | String |
-| ┖ className  | 类别名称 | String |
 | financialOverviewDTO  | 财务今日概况 | FinancialOverviewDTO |
 | ┖ lastBalance  | 上期结余 | Double |
 | ┖ incomeToday  | 今日收入 | Double |
@@ -280,65 +275,7 @@
                 "id": null,
                 "className": null
             }
-        ],
-        "changeType": [
-            {
-                "countSum": null,
-                "accentSum": 171500.0,
-                "month": "2021-03",
-                "id": null,
-                "className": "窗口收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 337200.0,
-                "month": "2021-04",
-                "id": null,
-                "className": "窗口收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 127800.0,
-                "month": "2021-05",
-                "id": null,
-                "className": "窗口收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 1000.0,
-                "month": "2021-05",
-                "id": null,
-                "className": "汇款收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 161850.0,
-                "month": "2021-06",
-                "id": null,
-                "className": "窗口收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 5600.0,
-                "month": "2021-07",
-                "id": null,
-                "className": "窗口收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 2685.0,
-                "month": "2021-07",
-                "id": null,
-                "className": "收押收款"
-            },
-            {
-                "countSum": null,
-                "accentSum": 1500.0,
-                "month": "2021-09",
-                "id": null,
-                "className": "窗口收款"
-            }
-        ],
+        ]
         "financialOverviewDTO": {
             "lastBalance": 0.0,
             "incomeToday": 0.0,
