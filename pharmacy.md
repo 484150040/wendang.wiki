@@ -51,12 +51,9 @@
 |  参数   | 名称  |  类型  |  必选  |
 |  :----  | :----  | :---- |  :---- | 
 | prisonId  | 监所编号 | String | true |
-  
-```json
-{
-    "prisonId":"330181111"
-}
-```
+| startTime| 开始时间 | String | true |
+| endTime  | 结束时间 | String | true |
+
 ##### 返回参数：
 |  参数   | 名称  |  类型  |
 |  :----  | :----  | :---- |
@@ -72,69 +69,138 @@
 | ┖month  | 日期 | String |
 | ┖name  | 名称 | String |
 | ┖countSum  | 人数 | String |
-
+| ┖┖thisYear  | 近半年数据 | String |
+| ┖┖┖month  | 日期 | String |
+| ┖┖┖name  | 名称 | String |
+| ┖┖┖countSum  | 人数 | String |
+| ┖┖lastYear  | 去年半年数据 | String |
+| ┖┖┖month  | 日期 | String |
+| ┖┖┖name  | 名称 | String |
+| ┖┖┖countSum  | 人数 | String |
 ```json
 {
     "data": {
         "etiologicalSymptoms": [
             {
                 "month": null,
-                "name": "冠心病",
-                "countSum": 1
+                "name": "先天性心脏病",
+                "countSum": 2,
+                "lastYear": null,
+                "thisYear": null
             },
             {
                 "month": null,
-                "name": "高血压病",
-                "countSum": 3
+                "name": "冠心病",
+                "countSum": 1,
+                "lastYear": null,
+                "thisYear": null
             }
         ],
         "distribution": [
             {
                 "month": null,
                 "name": "监区01",
-                "countSum": 47
-            },
-            {
-                "month": null,
-                "name": "监区02",
-                "countSum": 4
-            },
-            {
-                "month": null,
-                "name": "监区04",
-                "countSum": 33
-            },
-            {
-                "month": null,
-                "name": "监区06",
-                "countSum": 2
-            },
-            {
-                "month": null,
-                "name": "监区11",
-                "countSum": 6
+                "countSum": 23,
+                "lastYear": null,
+                "thisYear": null
             }
         ],
         "diseaseType": [
             {
                 "month": null,
-                "name": "外用药",
-                "countSum": 40
+                "name": "冠心病",
+                "countSum": 11,
+                "lastYear": [],
+                "thisYear": [
+                    {
+                        "month": "2022-05",
+                        "name": null,
+                        "countSum": 1,
+                        "lastYear": null,
+                        "thisYear": null
+                    },
+                    {
+                        "month": "2022-04",
+                        "name": null,
+                        "countSum": 10,
+                        "lastYear": null,
+                        "thisYear": null
+                    }
+                ]
             },
             {
                 "month": null,
-                "name": "口服药",
-                "countSum": 544
+                "name": "风心病",
+                "countSum": 5,
+                "lastYear": [],
+                "thisYear": [
+                    {
+                        "month": "2022-04",
+                        "name": null,
+                        "countSum": 5,
+                        "lastYear": null,
+                        "thisYear": null
+                    }
+                ]
             },
             {
                 "month": null,
-                "name": "注射药",
-                "countSum": 18
+                "name": "先天性心脏病",
+                "countSum": 4,
+                "lastYear": [],
+                "thisYear": [
+                    {
+                        "month": "2022-05",
+                        "name": null,
+                        "countSum": 2,
+                        "lastYear": null,
+                        "thisYear": null
+                    },
+                    {
+                        "month": "2022-04",
+                        "name": null,
+                        "countSum": 2,
+                        "lastYear": null,
+                        "thisYear": null
+                    }
+                ]
             },
             {
                 "month": null,
-                "name": "喷雾剂",
-                "countSum": 1
+                "name": "心血管系统疾病",
+                "countSum": 2,
+                "lastYear": [],
+                "thisYear": [
+                    {
+                        "month": "2022-04",
+                        "name": null,
+                        "countSum": 5,
+                        "lastYear": null,
+                        "thisYear": null
+                    }
+                ]
+            },
+            {
+                "month": null,
+                "name": "胃炎",
+                "countSum": 1,
+                "lastYear": [],
+                "thisYear": [
+                    {
+                        "month": "2022-04",
+                        "name": null,
+                        "countSum": 3,
+                        "lastYear": null,
+                        "thisYear": null
+                    },
+                    {
+                        "month": "2022-03",
+                        "name": null,
+                        "countSum": 50,
+                        "lastYear": null,
+                        "thisYear": null
+                    }
+                ]
             }
         ]
     },
