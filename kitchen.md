@@ -74,7 +74,7 @@
 
 #### 接口名称：病号餐人数 消费记录窗口
 
-#### 请求方式：POST
+#### 请求方式：GET
 
 ##### URL：http://192.168.11.93:8111/api/visual/specialDiet/selectSickPatients
 
@@ -82,12 +82,8 @@
 |  参数   | 名称  |  类型  |  必选  |
 |  :----  | :----  | :---- |  :---- | 
 | prisonHouseId  | 监所编号 | String | true |
+| className  | 类型名称（加餐类，病号类，清真类） | String | true |
   
-```json
-{
-    "prisonHouseId":"330181111"
-}
-```
 ##### 返回参数：
 |  参数   | 名称  |  类型  |
 |  :----  | :----  | :---- |
